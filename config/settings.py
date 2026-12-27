@@ -35,6 +35,7 @@ INSTALLED_APPS = [
     "attendance",
 ]
 MIDDLEWARE = [
+    "attendance.moved.SiteMovedMiddleware",  # הודעת מעבר לכתובת החדשה (רק כשמוגדר SITE_MOVED_TO)
     "django.middleware.security.SecurityMiddleware",
     "whitenoise.middleware.WhiteNoiseMiddleware",
     "django.contrib.sessions.middleware.SessionMiddleware",
